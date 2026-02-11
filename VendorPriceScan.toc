@@ -1,0 +1,10 @@
+## Interface: 11200
+## Title: Vendor Price Scan
+## Notes: Scans and saves vendor prices for items
+## SavedVariables: VendorPriceScan_Data
+## SavedVariablesPerCharacter: VendorPriceScan_CharData
+## Version: 1.0
+
+VendorPriceScan_Constants.lua
+VendorPriceScan_UI.lua
+VendorPriceScan.lua
